@@ -1,0 +1,23 @@
+# Never bake secrets or local state into the image (SECURITY_AUDIT.md H4).
+.git
+.github
+node_modules
+npm-debug.log
+account.txt
+account2.txt
+account3.txt
+account*.json
+config.json
+configCommands.json
+.session_secret
+.env
+.env.*
+ariyan_database/
+database/data/
+*.sqlite
+*.sqlite3
+scripts/cmds/cache/
+scripts/cmds/tmp/
+*.md
+Dockerfile
+.dockerignore

@@ -1,0 +1,170 @@
+{
+  "facebookAccount": {
+    "userAgent": "Mozilla/5.0 (Linux; Android 14; SM-S928B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36",
+    "i_user": "",
+    "proxy": {}
+  },
+  "antiInbox": false,
+  "language": "en",
+  "nickNameBot": "গেসুকে 😈",
+  "prefix": "-",
+  "noPrefix": true,
+  "adminOnly": {
+    "enable": false,
+    "ignoreCommand": []
+  },
+  "adminBot": [
+    "61596751652149"
+  ],
+  "master": [
+    "61596751652149"
+  ],
+  "DEV": [
+    "61596751652149"
+  ],
+  "premiumUsers": [],
+  "devUsers": [
+    "61596751652149"
+  ],
+  "whiteListMode": {
+    "enable": false,
+    "whiteListIds": []
+  },
+  "whiteListModeThread": {
+    "enable": false,
+    "whiteListThreadIds": []
+  },
+  "database": {
+    "type": "json",
+    "uriMongodb": "${MONGO_URI}",
+    "autoSyncWhenStart": false,
+    "autoRefreshThreadInfoFirstTime": true
+  },
+  "timeZone": "Asia/Dhaka",
+  "dashBoard": {
+    "enable": true,
+    "expireVerifyCode": 300000,
+    "port": 5000
+  },
+  "serverUptime": {
+    "enable": false,
+    "port": 5000,
+    "socket": {
+      "enable": true,
+      "channelName": "uptime",
+      "verifyToken": ""
+    }
+  },
+  "spamProtection": {
+    "commandThreshold": 8,
+    "timeWindow": 10,
+    "banDuration": 24
+  },
+  "autoRestart": {
+    "time": null
+  },
+  "autoUptime": {
+    "enable": true,
+    "timeInterval": 180,
+    "url": ""
+  },
+  "autoLoadScripts": {
+    "enable": false,
+    "ignoreCmds": "",
+    "ignoreEvents": ""
+  },
+  "autoRefreshFbstate": true,
+  "autoReloginWhenChangeAccount": false,
+  "autoRestartWhenListenMqttError": false,
+  "restartListenMqtt": {
+    "enable": true,
+    "timeRestart": 3600000,
+    "delayAfterStopListening": 2000,
+    "logNoti": true
+  },
+  "notiWhenListenMqttError": {
+    "telegram": {
+      "enable": false,
+      "botToken": "",
+      "chatId": "",
+      "note": "Can send notifications to many chatId, separate by comma or space, example: \"123456789 987654321\" (without backslash)"
+    },
+    "discordHook": {
+      "enable": false,
+      "webhookUrl": "",
+      "note": "Can send notifications to many webhookUrl, separate by comma or space, example: \"https://discord.com/api/webhooks/123456789/123456789 https://discord.com/api/webhooks/987654321/987654321\" (without backslash)"
+    }
+  },
+  "hideNotiMessage": {
+    "commandNotFound": false,
+    "adminOnly": false,
+    "threadBanned": false,
+    "userBanned": false,
+    "needRoleToUseCmd": false,
+    "needRoleToUseCmdOnReply": false,
+    "needRoleToUseCmdOnReaction": false
+  },
+  "logEvents": {
+    "disableAll": true,
+    "message": true,
+    "message_reaction": true,
+    "message_unsend": true,
+    "message_reply": true,
+    "event": true,
+    "read_receipt": false,
+    "typ": false,
+    "presence": false
+  },
+  "typingIndicator": {
+    "enable": false,
+    "maxDuration": 4000
+  },
+  "replyDelay": {
+    "enabled": false,
+    "minMs": 800,
+    "maxMs": 3000
+  },
+  "optionsFca": {
+    "online": true,
+    "selfListen": false,
+    "selfListenEvent": true,
+    "listenEvents": true,
+    "listenTyping": true,
+    "updatePresence": false,
+    "autoMarkDelivery": false,
+    "autoMarkRead": true,
+    "autoReconnect": true,
+    "forceLogin": true,
+    "simulateTyping": false,
+    "randomUserAgent": false,
+    "persona": "desktop",
+    "stealthMode": true,
+    "maxConcurrentRequests": 5,
+    "maxRequestsPerMinute": 50,
+    "requestCooldownMs": 60000,
+    "errorCacheTtlMs": 300000
+  },
+  "midjourney": {
+    "apiUrl": "http://127.0.0.1:8080",
+    "fallbackApiUrl": "http://127.0.0.1:8080",
+    "apiKey": ""
+  },
+  "pastebin": {
+    "apiUrl": "http://127.0.0.1:8084"
+  },
+  "catbox": {
+    "apiUrl": "http://127.0.0.1:8082"
+  },
+  "lunart": {
+    "apiUrl": "http://127.0.0.1:8085"
+  },
+  "e2eeBridge": {
+    "enabled": true,
+    "baseUrl": "http://127.0.0.1:8083",
+    "pollIntervalMs": 500,
+    "apiKey": "9efc01897e3e51c9ed0fa063ffbc8339872dc57894f4ef0ee25e0aa4f8e41d96"
+  },
+  "lunartEdit": {
+    "apiUrl": "http://127.0.0.1:8086"
+  }
+}

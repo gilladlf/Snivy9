@@ -1,0 +1,7 @@
+# Secrets and runtime state — never commit these.
+profile/
+session.json
+.env
+.pin-auto-attempted
+*.log
+node_modules/

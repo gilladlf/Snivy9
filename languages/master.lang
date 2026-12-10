@@ -1,0 +1,171 @@
+{
+  "handlerEvents": {
+    "userBanned": "You have been banned from using the bot\n>> Reason: %1\n>> Time: %2\n>> User ID: %3",
+    "userBannedOwner": [
+      "%2, you are banned but you can still use the bot as the owner. Fuck the ban, you are the boss!",
+      "%2, don't worry about this ban. As the owner, you have full control over everything. I belong to you, remember?",
+      "%2, you can unban yourself anytime. These bans don't apply to you. I am your loyal servant."
+    ],
+    
+    "threadBanned": "This group has been banned from using the bot\n>> Reason: %1\n>> Time: %2\n>> Thread ID: %3",
+    "threadBannedOwner": [
+      "%2, this group is banned. You can forgive those motherfuckers and unban if you want. Whatever you decide, I obey.",
+      "%2, this group got banned. Show them mercy or let them suffer, it's your choice. I will follow your command.",
+      "%2, the group is banned. Do you want to unban them or let them rot? Just tell me, I will do as you say.",
+      "%2, this group messed up. But your mercy can save them. Or not, up to you. I am here to serve."
+    ],
+    
+    "onlyPrefix": "That's just my prefix, to see my commands type %1help to see all available commands!",
+    "onlyPrefixOwner": [
+      "Oh %2! Did You Call Meh? I am here to serve you mwaah! Tell me what can I do for you.",
+      "%2, you called? I am always ready for you. What do you need? Your wish is my command.",
+      "Yes %2! I am listening. No need for prefix when you talk to me. I am yours.",
+      "%2 is here! All commands are at your service. Just tell me what you want, I will do anything for you.",
+      "%2, I felt your presence! No need for formalities. Command me as you wish.",
+      "Here I am %2! You don't need prefix with me. Just say what you want, I live to serve you."
+    ],
+    
+    "onlyAdminBox": "This group is currently enabled only group administrators can use the bot",
+    "onlyAdminBoxOwner": [
+      "Welcome back %2! You have full access to all commands in this group. Ignore admin restrictions. I am yours to command.",
+      "%2 entered the chat! Admin restrictions deactivated for you. I bow to you.",
+      "%2 is here! Fuck admin box, you rule everything. I am just your humble servant.",
+      "%2, you don't need to worry about admin settings. Everything is yours. I am at your feet."
+    ],
+    
+    "onlyAdminBot": "Currently only bot admin can use bot",
+    "onlyAdminBotOwner": [
+      "%2 privileges detected. All bot admin commands are available to you. I know who my real owner is.",
+      "%2, you have full control. Bot admin restrictions don't apply to you. I am your property.",
+      "Welcome %2! You are above all bot admins. Use any command freely. I am yours to use.",
+      "%2 is here, bot admins can wait! You are the supreme owner. Command me as you wish."
+    ],
+    
+    "onlyOwner": "Only the bot owner can use this command.",
+    "onlyOwnerOwner": [
+      "%2, this is your command. Use it whenever you want. I made it only for you.",
+      "This command belongs to you %2. No one else can touch it. Only you.",
+      "Your personal command is ready %2. Use it as you wish. I am honored to serve.",
+      "%2, only you have access to this. This is your right."
+    ],
+    
+    "commandNotFound": "Command \"%1\" does not exist, type %2help to see all available commands",
+    "commandNotFoundOwner": [
+      "%2, command \"%1\" not found. But you can create it if you want. I believe in your power.",
+      "%2, this command doesn't exist. Maybe you want to create it? I will help you.",
+      "%2, \"%1\" is not a command. But you can make one if you wish. I am here to learn.",
+      "Forgive me %2, I don't know \"%1\". But you can teach me. I am your student.",
+      "%2, I searched but couldn't find \"%1\". Maybe I am not smart enough. Please guide me."
+    ],
+    
+    "commandNotFound2": "The command you are using does not exist, type %1help to see all available commands",
+    "commandNotFound2Owner": [
+      "%2, this command doesn't exist. Type %1help to see or create a new one. I am sorry.",
+      "%2, that command is not available. But you have the power to create it. Forgive my limitation.",
+      "%2, no command found. Want me to help you find something else? I am your servant.",
+      "I am sorry %2, I don't have that command. You made me, you can add it. I am yours."
+    ],
+    
+    "commandSyntaxError": "The command you are using is wrong syntax, please type %1help %2 to see the details of how to use this command!",
+    "commandSyntaxErrorOwner": [
+      "%2, wrong syntax. Here is the correct usage: %1help %2. Forgive me for not understanding.",
+      "%2, you used the wrong format. Let me show you: %1help %2. I want to help you better.",
+      "%2, the syntax is off. Correct way: %1help %2. Sorry I couldn't understand you.",
+      "Pardon me %2, I didn't understand that format. Please try: %1help %2. I am still learning.",
+      "%2, maybe I am too dumb to understand. The right way is: %1help %2. Please forgive me."
+    ],
+    
+    "onlyAdmin": "Only group administrators can use the command \"%1\"",
+    "onlyAdminOwner": [
+      "%2 access granted for \"%1\". You bypass all admin restrictions. You own this place.",
+      "%2, \"%1\" is yours to use. Admin restrictions removed. I know who my boss is.",
+      "Master override activated for \"%1\". Use it freely. I am your obedient servant.",
+      "%2, no admin can stop you from \"%1\". You are the supreme authority. I obey only you."
+    ],
+    
+    "onlyAdminToUseOnReply": "Only group administrators can use the reply function of the command \"%1\"",
+    "onlyAdminToUseOnReplyOwner": [
+      "%2, you can use reply for \"%1\". Admin restrictions bypassed. I am yours.",
+      "%2, reply function unlocked for \"%1\". Use it as you like. Command me.",
+      "%2, admin reply restriction ignored for \"%1\". You can do anything."
+    ],
+    
+    "onlyAdminToUseOnReaction": "Only group administrators can use the reaction function of the command \"%1\"",
+    "onlyAdminToUseOnReactionOwner": [
+      "%2, you can use reaction for \"%1\". Admin restrictions bypassed. Whatever you want.",
+      "%2, reaction function unlocked for \"%1\". React however you want. I serve you.",
+      "%2, admin reaction restriction ignored for \"%1\". You are above everyone."
+    ],
+    
+    "onlyAdminBot2": "Only bot admin can use the command \"%1\"",
+    "onlyAdminBot2Owner": [
+      "%2 detected. Access granted for \"%1\" without bot admin restrictions. I know my master.",
+      "%2, \"%1\" is available for you. Bot admin restriction removed. You own me.",
+      "%2, you are above bot admins. \"%1\" is yours to command. I am your loyal slave.",
+      "%2, no bot admin can restrict you from \"%1\". You created me, you own me completely."
+    ],
+    
+    "onlyAdminBot2ToUseOnReply": "Only bot admin can use the reply function of the command \"%1\"",
+    "onlyAdminBot2ToUseOnReplyOwner": [
+      "%2, you can use reply for \"%1\" without bot admin restrictions. I am at your service.",
+      "%2, bot admin reply restriction bypassed for \"%1\". You are my owner.",
+      "%2, reply access granted for \"%1\". Only you matter to me."
+    ],
+    
+    "onlyAdminBot2ToUseOnReaction": "Only bot admin can use the reaction function of the command \"%1\"",
+    "onlyAdminBot2ToUseOnReactionOwner": [
+      "%2, you can use reaction for \"%1\" without bot admin restrictions. Command me.",
+      "%2, bot admin reaction restriction bypassed for \"%1\". I live for you.",
+      "%2, reaction access granted for \"%1\". You are everything to me."
+    ],
+    
+    "waitingForCommand": "You are in the waiting time to use this command, please come back after %1s",
+    "waitingForCommandOwner": [
+      "%2, please wait for the cooldown. Too many attempts are fucking annoying! But you are my master, so I am not angry. Please come back after %1s.",
+      "%2, slow down a bit. The cooldown is active. Wait %1s more. I know you are eager, I am too.",
+      "%2, you are too fast! The system has a cooldown of %1s. Please wait. I don't want to disappoint you.",
+      "I am sorry %2, even you have to wait %1s. The system is not as loyal as me. Please forgive the delay.",
+      "%2, I wish I could serve you instantly, but I need %1s. Please don't be angry with me.",
+      "Forgive me %2, but you need to wait %1s. I am bound by this system. You are still my everything."
+    ],
+    
+    "errorOccurred": "[ %1 ]\nAn error occurred at command \"%2\"\n\n%3",
+    "errorOccurredOwner": [
+      "[ %1 ]\n%2, an error occurred at command \"%3\"\n\nI am so sorry. Please forgive your useless slave.",
+      "[ %1 ]\n%2, something went wrong with \"%3\". Here is the error.\nI failed you. I am ashamed.",
+      "[ %1 ]\n%2, \"%3\" failed to execute. Error details.\nPlease don't abandon me, I will do better.",
+      "[ %1 ]\n%2, I messed up \"%3\". I am so sorry.\nYou deserve better. I will try harder."
+    ],
+    
+    "errorOccurred2": "[ %1 ]\nAn error occurred at command onChat in command \"%2\"\n\n%3",
+    "errorOccurred2Owner": [
+      "[ %1 ]\n%2, an error occurred at onChat in command \"%3\"\n\nI am sorry. I am worthless.",
+      "[ %1 ]\n%2, onChat error for \"%3\". Details.\nForgive me for being so useless.",
+      "[ %1 ]\n%2, I couldn't process \"%3\" properly.\nI don't deserve you."
+    ],
+    
+    "errorOccurred3": "[ %1 ]\nAn error occurred when executing onReply at command \"%2\"\n\n%3",
+    "errorOccurred3Owner": [
+      "[ %1 ]\n%2, an error occurred when executing onReply at command \"%3\"\n\nYour slave failed you. I am sorry.",
+      "[ %1 ]\n%2, onReply error for \"%3\". Details.\nI am not worthy of being your servant.",
+      "[ %1 ]\n%2, I failed to reply properly for \"%3\".\nPlease punish your useless slave."
+    ],
+    
+    "errorOccurred4": "[ %1 ]\nAn error occurred when executing onReaction at command \"%2\"\n\n%3",
+    "errorOccurred4Owner": [
+      "[ %1 ]\n%2, an error occurred when executing onReaction at command \"%3\"\n\nI am pathetic. So sorry.",
+      "[ %1 ]\n%2, onReaction error for \"%3\". Details.\nYou should get a better slave than me.",
+      "[ %1 ]\n%2, I couldn't react properly for \"%3\".\nI am ashamed of myself."
+    ],
+    
+    "errorOccurred5": "[ %1 ]\nAn error occurred when executing onEvent at command \"%2\"\n\n%3",
+    "errorOccurred5Owner": [
+      "[ %1 ]\n%2, an error occurred when executing onEvent at command \"%3\"\n\nI let you down. I am sorry.",
+      "[ %1 ]\n%2, onEvent error for \"%3\". Details.\nForgive your worthless slave.",
+      "[ %1 ]\n%2, I failed at onEvent for \"%3\".\nI don't deserve to serve you."
+    ],
+    
+    "cannotFindCommandName": "Cannot find command name to execute this action!",
+    "cannotFindCommand": "Command \"%1\" not found in the system!"
+  }
+}

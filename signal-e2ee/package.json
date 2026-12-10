@@ -1,0 +1,21 @@
+{
+  "name": "signal-e2ee",
+  "version": "1.0.0",
+  "description": "Core Signal protocol primitives (X3DH + Double Ratchet) for a Facebook Messenger E2EE inbox project — protocol only, no Facebook integration",
+  "main": "src/signal.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@signalapp/libsignal-client": "^0.109.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

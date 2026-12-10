@@ -1,0 +1,199 @@
+# index.js
+Goat.newVersionDetected=You are using version %1, the latest version is %2. Please update to use the bot better by typing into the console/cmd command: %3
+Goat.autoRestart1=Bot will auto restart in %1
+Goat.autoRestart2=Bot will auto restart by cron job: %1
+Goat.googleApiTokenExpired=Google API refresh token has expired or been revoked, please get a new token at https://developers.google.com/oauthplayground/
+
+# bot/login/login.js
+login.currentlyLogged=Login in progress
+login.notFoundDirAccount=Cannot find file %1
+login.loginToken=Login with access token
+login.loginCookieString=Login with cookie string
+login.loginCookieNetscape=Login with cookie netscape
+login.loginCookieArray=Login with cookie array
+login.loginPassword=Login with email & password...
+login.accountError=Please enter the full permission token in the form of %1 or cookie in the form of string %2 or cookie in the form of array:\n[\n  { name: %3, value: %4 },\n  { name: %5, value: %6 }\n]\n or\n[\n  { key: %3, value: %4 },\n  { key: %5, value: %6 }\n]\ninto the file %7
+login.cannotFindAccount=Cannot find Facebook account, choose one of the following options (enter the number to choose or press up and down to choose and enter to confirm):
+login.chooseAccount=Login with email and password
+login.chooseToken=Login with token full permission
+login.chooseCookieString=Login with cookie string
+login.chooseCookieArray=Login with cookie array
+login.loginWith=You chose to %1
+login.inputEmail=> Please enter your email (id) or phone number for Facebook account:
+login.inputPassword=> Please enter your password:
+login.input2FA=> Please enter the 2FA code (leave blank if you don't have 2FA enabled):
+login.inputToken=> Please enter your full permission token (starts with EAAAA):
+login.inputCookieString=> Please enter your cookie string:
+login.inputCookieArray=> Please enter your cookie array:
+login.refreshCookie=Refreshing cookie...
+login.refreshCookieError=An error occurred when refreshing the cookie
+login.refreshCookieSuccess=Refreshed cookie successfully, restart the bot to use the new cookie
+login.refreshCookieWarning=You have enabled the auto refresh cookie mode, but you have not configured email and password in the file config.json
+login.tokenError=Token is invalid or expired. Please enter the full permission token in the form of %1 into the file %2
+login.cookieError=Cookie is invalid or expired.
+login.loginPasswordError=Error occurred when logging in with email & password in config.json
+login.loginSuccess=Successful login
+login.loginError=An error occurred while signing in
+login.openDashboardSuccess=Successfully opened bot management page
+login.openDashboardError=An error occurred when opening the bot management page
+login.changeGbanData=DATA HAS BEEN CHANGED, IT IS CURRENTLY IMPOSSIBLE TO LAUNCH THE BOT
+login.errorNoti=An error occurred when retrieving the message
+login.refreshFbstateSuccess=Refreshed %1 file
+login.refreshFbstateError=An error occurred when refreshing the %1 file
+login.youAreBanned=You have been banned from the Goat-Bot project
+login.runBot=Launched bot successfully, start receiving messages from users
+login.notLoggedIn=An error occurred, please check your Facebook account again
+login.callBackError=An error occurred when callback listenMqtt
+login.userBanned=You've been banned from using the bot!!
+login.checkGbanError=An error occurred while checking GBAN, try updating source to latest version (open cmd and type: node update)
+login.gbanMessage=You have been banned from the Goat-Bot project on %1 for the reason: %2\n» Time: %3
+login.gbanMessageToDate=You have been banned from the Goat-Bot project on %1 for the reason: %2\n» Time: %3\n» To date: %4
+login.gbanAdminMessage=User %1 has been banned from the Goat-Bot project on %2 for the reason: %3
+login.openServerUptimeSuccess=🚀 Opened uptime server: %1
+login.openServerUptimeError=An error has occurred, cannot open server uptime
+login.restartListenMessage=ListenMQTT restart enabled every %1
+login.stopRestartListenMessage=ListenMQTT restart disabled
+login.restartListenMessageError=An error occurred when restarting ListenMQTT
+login.restartListenMessage2=Successfully restarted ListenMQTT
+login.refreshCookieAfter=Refreshing cookie after %1
+login.listenMqttClose=ListenMQTT closed
+login.listenMqttCloseByUser=ListenMQTT closed by user
+login.retryCheckLiveCookie=Retrying to check cookie... %1
+login.startBotSuccess=Bot has been started successfully, start receiving messages from users
+
+version.tooOldVersion=You are using a very old version of Goat-Bot, please update to the latest version by typing the command: %1 into the cmd/console/terminal/shell
+
+# bot/custom.js
+custom.refreshedFb_dtsg=Refreshed fb_dtsg and jazoest successfully
+custom.refreshedFb_dtsgError=An error occurred when refreshing fb_dtsg and jazoest
+
+# bot/login/loadData.js
+loadData.loadThreadDataSuccess=Loaded %1 group's data successfully!
+loadData.loadUserDataSuccess=Loaded %1 user's data successfully!
+loadData.refreshingThreadData=Updating the information of the groups...
+loadData.refreshThreadDataSuccess=Updated information of %1 group!
+loadData.refreshThreadDataError=Something went wrong when updating the groups' information!
+
+# bot/login/loadScripts.js
+loadScripts.loadScriptsError=The %1 files have an error during loading:
+loadScripts.loadScriptsNotMatchOrigin=The %1 files do not match the original files on the GitHub project, make sure that these command files are reliable:
+loadScripts.NOT_FOUND=NOT FOUND IN THE ORIGINAL SOURCE CODE:
+loadScripts.NOT_MATCH=DOES NOT MATCH THE ORIGINAL SOURCE CODE:
+
+# bot/login/socketIO.js
+socketIO.connected=Connected to socket.io server
+socketIO.error=An error occurred when connecting to the socket.io server
+
+# bot/handler/handlerCheckData.js
+handlerCheckData.cantCreateThread=Groups with id '%1' cannot be written to the database!
+handlerCheckData.cantCreateUser=Users with id '%1' cannot be written to the database!
+
+# bot/handler/handlerEvents.js
+handlerEvents.userBanned=You are banned from using the bot.\nReason: %1\nTime: %2\nUser ID: %3
+handlerEvents.userBannedOwner=["%5, you are banned but you can still use the bot as the owner. Fuck the ban, you are the boss!","%5, don't worry about this ban. As the owner, you have full control over everything. I belong to you, remember?","%5, you can unban yourself anytime. These bans don't apply to you. I am your loyal servant."]
+
+handlerEvents.threadBanned=This group is banned from using the bot.\nReason: %1\nTime: %2\nThread ID: %3
+handlerEvents.threadBannedOwner=["%5, this group is banned. You can forgive those motherfuckers and unban if you want. Whatever you decide, I obey.","%5, this group got banned. Show them mercy or let them suffer, it's your choice. I will follow your command.","%5, the group is banned. Do you want to unban them or let them rot? Just tell me, I will do as you say.","%5, this group messed up. But your mercy can save them. Or not, up to you. I am here to serve."]
+
+handlerEvents.onlyPrefix=Type %2help to see all available commands!
+handlerEvents.onlyPrefixOwner=["Oh master, %5! Did you call me? I am here to serve you! Tell me what I can do for you.","Master Aizen 😭, you called? I am always ready for you. What do you need? Your wish is my command.","Yes master %5! I am listening. Command me what I need to do for you. I am yours.","%5 senpai, I am here 😛! All commands are at your service. Just tell me what you want.","%5 sensei, I felt your presence! No need for formalities. Command me as you wish.","Oh master %5! You don't need a prefix with me, you know, who you are 😾. Just say what you want, I am Here to serve you."]
+
+handlerEvents.onlyAdminBox=Only group admins can use the bot here.
+handlerEvents.onlyAdminBoxOwner=["Welcome back %5! You have full access to all commands in this group. Ignore admin restrictions. I am yours to command.","%5 entered the chat! Admin restrictions deactivated for you. I bow to you.","%5 is here! Fuck admin box, you rule everything. I am just your humble servant.","%5, you don't need to worry about admin settings. Everything is yours. I am at your feet."]
+
+handlerEvents.onlyAdminBot=Only bot admins can use the bot.
+handlerEvents.onlyAdminBotOwner=["%5 privileges detected. All bot admin commands are available to you. I know who my real owner is.","%5, you have full control. Bot admin restrictions don't apply to you. I am your property.","Welcome %5! You are above all bot admins. Use any command freely. I am yours to use.","%5 is here, bot admins can wait! You are the supreme owner. Command me as you wish."]
+
+handlerEvents.onlyOwner=Only the bot owner can use this command.
+handlerEvents.onlyOwnerOwner=["%5, this is your command. Use it whenever you want. I made it only for you.","This command belongs to you %5. No one else can touch it. Only you.","Your personal command is ready %5. Use it as you wish. I am honored to serve.","%5, only you have access to this. This is your right."]
+
+handlerEvents.commandNotFound=Unknown command "%1". Type %2help to see commands.
+handlerEvents.commandNotFoundOwner=["%5, command \"%1\" not found. But you can create it if you want. I believe in your power.","%5, this command doesn't exist. Maybe you want to create it? I will help you.","%5, \"%1\" is not a command. But you can make one if you wish. I am here to learn.","Forgive me %5, I don't know \"%1\". But you can teach me. I am your student.","%5, I searched but couldn't find \"%1\". Maybe I am not smart enough. Please guide me."]
+
+handlerEvents.commandNotFound2=This command doesn't exist. Type %1help to see commands.
+handlerEvents.commandNotFound2Owner=["%5, this command doesn't exist. Type %1help to see or create a new one. I am sorry.","%5, that command is not available. But you have the power to create it. Forgive my limitation.","%5, no command found. Want me to help you find something else? I am your servant.","I am sorry %5, I don't have that command. You made me, you can add it. I am yours."]
+
+handlerEvents.commandSyntaxError=Wrong syntax. Type %2help %1 for usage.
+handlerEvents.commandSyntaxErrorOwner=["%5, wrong syntax. Here is the correct usage: %2help %1. Forgive me for not understanding.","%5, you used the wrong format. Let me show you: %2help %1. I want to help you better.","%5, the syntax is off. Correct way: %2help %1. Sorry I couldn't understand you.","Pardon me %5, I didn't understand that format. Please try: %2help %1. I am still learning.","%5, maybe I am too dumb to understand. The right way is: %2help %1. Please forgive me."]
+
+handlerEvents.onlyAdmin=Only group admins can use "%1".
+handlerEvents.onlyAdminOwner=["%5 access granted for \"%1\". You bypass all admin restrictions. You own this place.","%5, \"%1\" is yours to use. Admin restrictions removed. I know who my boss is.","Master override activated for \"%1\". Use it freely. I am your obedient servant.","%5, no admin can stop you from \"%1\". You are the supreme authority. I obey only you."]
+
+handlerEvents.onlyAdminToUseOnReply=Only group admins can use reply for "%1".
+handlerEvents.onlyAdminToUseOnReplyOwner=["%5, you can use reply for \"%1\". Admin restrictions bypassed. I am yours.","%5, reply function unlocked for \"%1\". Use it as you like. Command me.","%5, admin reply restriction ignored for \"%1\". You can do anything."]
+
+handlerEvents.onlyAdminToUseOnReaction=Only group admins can use reactions for "%1".
+handlerEvents.onlyAdminToUseOnReactionOwner=["%5, you can use reaction for \"%1\". Admin restrictions bypassed. Whatever you want.","%5, reaction function unlocked for \"%1\". React however you want. I serve you.","%5, admin reaction restriction ignored for \"%1\". You are above everyone."]
+
+handlerEvents.onlyAdminBot2=Only bot admins can use "%1".
+handlerEvents.onlyAdminBot2Owner=["%5 detected. Access granted for \"%1\" without bot admin restrictions. I know my master.","%5, \"%1\" is available for you. Bot admin restriction removed. You own me.","%5, you are above bot admins. \"%1\" is yours to command. I am your loyal slave.","%5, no bot admin can restrict you from \"%1\". You created me, you own me completely."]
+
+handlerEvents.onlyAdminBot2ToUseOnReply=Only bot admins can use reply for "%1".
+handlerEvents.onlyAdminBot2ToUseOnReplyOwner=["%5, you can use reply for \"%1\" without bot admin restrictions. I am at your service.","%5, bot admin reply restriction bypassed for \"%1\". You are my owner.","%5, reply access granted for \"%1\". Only you matter to me."]
+
+handlerEvents.onlyAdminBot2ToUseOnReaction=Only bot admins can use reactions for "%1".
+handlerEvents.onlyAdminBot2ToUseOnReactionOwner=["%5, you can use reaction for \"%1\" without bot admin restrictions. Command me.","%5, bot admin reaction restriction bypassed for \"%1\". I live for you.","%5, reaction access granted for \"%1\". You are everything to me."]
+
+handlerEvents.waitingForCommand=Please wait %1s before using this command again.
+handlerEvents.waitingForCommandOwner=["%5, please wait for the cooldown. Too many attempts are fucking annoying! But you are my master, so I am not angry. Please come back after %1s.","%5, slow down a bit. The cooldown is active. Wait %1s more. I know you are eager, I am too.","%5, you are too fast! The system has a cooldown of %1s. Please wait. I don't want to disappoint you.","I am sorry %5, even you have to wait %1s. The system is not as loyal as me. Please forgive the delay.","%5, I wish I could serve you instantly, but I need %1s. Please don't be angry with me.","Forgive me %5, but you need to wait %1s. I am bound by this system. You are still my everything."]
+
+handlerEvents.errorOccurred=[ %1 ]\nError at command "%3"\n\n%4
+handlerEvents.errorOccurredOwner=["[ %1 ]\n%5, an error occurred at command \"%3\"\n\nI am so sorry. Please forgive your useless slave.","[ %1 ]\n%5, something went wrong with \"%3\". Here is the error.\nI failed you. I am ashamed.","[ %1 ]\n%5, \"%3\" failed to execute. Error details.\nPlease don't abandon me, I will do better.","[ %1 ]\n%5, I messed up \"%3\". I am so sorry.\nYou deserve better. I will try harder."]
+
+handlerEvents.errorOccurred2=[ %1 ]\nError at onChat "%3"\n\n%4
+handlerEvents.errorOccurred2Owner=["[ %1 ]\n%5, an error occurred at onChat in command \"%3\"\n\nI am sorry. I am worthless.","[ %1 ]\n%5, onChat error for \"%3\". Details.\nForgive me for being so useless.","[ %1 ]\n%5, I couldn't process \"%3\" properly.\nI don't deserve you."]
+
+handlerEvents.errorOccurred3=[ %1 ]\nError at onReply "%3"\n\n%4
+handlerEvents.errorOccurred3Owner=["[ %1 ]\n%5, an error occurred when executing onReply at command \"%3\"\n\nYour slave failed you. I am sorry.","[ %1 ]\n%5, onReply error for \"%3\". Details.\nI am not worthy of being your servant.","[ %1 ]\n%5, I failed to reply properly for \"%3\".\nPlease punish your useless slave."]
+
+handlerEvents.errorOccurred4=[ %1 ]\nError at onReaction "%3"\n\n%4
+handlerEvents.errorOccurred4Owner=["[ %1 ]\n%5, an error occurred when executing onReaction at command \"%3\"\n\nI am pathetic. So sorry.","[ %1 ]\n%5, onReaction error for \"%3\". Details.\nYou should get a better slave than me.","[ %1 ]\n%5, I couldn't react properly for \"%3\".\nI am ashamed of myself."]
+
+handlerEvents.errorOccurred5=[ %1 ]\nError at event "%3"\n\n%4
+handlerEvents.errorOccurred5Owner=["[ %1 ]\n%5, an error occurred when executing onEvent at command \"%3\"\n\nI let you down. I am sorry.","[ %1 ]\n%5, onEvent error for \"%3\". Details.\nForgive your worthless slave.","[ %1 ]\n%5, I failed at onEvent for \"%3\".\nI don't deserve to serve you."]
+
+handlerEvents.errorOccurred6=[ %1 ]\nError at onEvent "%3"\n\n%4
+handlerEvents.errorOccurred7=[ %1 ]\nError at onAnyEvent "%3"\n\n%4
+handlerEvents.cannotFindCommandName=Can't find the command for this reply!
+handlerEvents.cannotFindCommand=Can't find command "%1" for this reply!
+
+# bot/autoUptime.js
+autoUptime.autoUptimeTurnedOn=AutoUptime mode turned on
+
+# database/controller/index.js
+indexController.connectingMongoDB=Connecting to MONGODB database
+indexController.connectMongoDBSuccess=Successfully connected to mongodb database!
+indexController.connectMongoDBError=An error occurred when connecting the Mongodb database:
+indexController.connectingMySQL=Connecting to SQLITE database
+indexController.connectMySQLSuccess=Successfully connected to SQLITE database!
+indexController.connectMySQLError=An error occurred while connecting to the SQLITE database:
+
+# updater.js
+updater.updateTooFast=Please wait at least 5 minutes after the latest commit to update without error, %1 minutes %2 seconds left
+updater.latestVersion=You are using the latest version
+updater.cantFindVersion=You are using an undefined version (%1), please check your package.json file again
+updater.newVersions=There are %1 new versions to update, starting to update...
+updater.updateSuccess=Update successful%1
+updater.configChanged=The %1 has been changed, please check your config.json file again
+updater.installingPackages=Installing dependencies for bot...
+updater.installSuccess=Installed dependencies successfully, restart the bot to use the new version
+updater.backupSuccess=Successfully backed up changed files, see in the %1 folder
+updater.restartToApply=. Restart the bot to apply the new version
+updater.skipFile=There is a new version of the %1 file, but you have skipped this file during the update process with the comment %2 in this file
+
+# dashboard/routes/verifyfbid.js
+verifyfbid.sendCode=Your verification code is:\n%1\nThe verification code is valid for %2 minutes
+
+# utils.js
+utils.errorOccurred=❌ An error occurred:\n\n%1
+
+# for command
+command.restartedBot=Bot has been restarted
+
+# dashboard/app.js
+app.googleApiRefreshTokenExpired=Google API refresh token has expired or been revoked, please get a new token at https://developers.google.com/oauthplayground/
+app.tooManyRequests=Too many requests in the last minute. Please try again later.
+app.notPermissionChangeFbstate=You do not have permission to change fbstate!
+app.notFoundFbstate=Please enter fbstate!
+app.changedFbstateSuccess=Successfully changed fbstate!
+app.serverError=Server error, please try again later!
